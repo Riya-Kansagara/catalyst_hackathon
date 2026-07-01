@@ -1,0 +1,6 @@
+{
+  "name": "Dynamic Syllabus Generator",
+  "description": "An AI-powered application for educators to generate complete, week-by-week curricula tuned to current industry standards based on a broad topic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
